@@ -18,7 +18,7 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 150px ;
+    padding: 10px 100px ;
 }
 
 .logo{
@@ -55,13 +55,13 @@ section {
     background-color: rgb(87, 202, 255);
 }
 
-.home h2{
+.spangreeting{
     color: #ffffff;
     font-size: 1.4em;
     font-weight: 600;
 }
 
-.home h2 span{
+.spanwork{
     display: inline-block;
     margin-top: 10px;
     color: #0051ff;
@@ -225,6 +225,7 @@ section {
     padding: 2em;
     display: flex;
     justify-content: space-between;
+    direction: ltr;
 }
 
 .footer-title{
@@ -267,4 +268,27 @@ section {
     .navigation a{
     font-size: 1em;
     }
+}
+
+#lang-toggle {
+  padding: 5px 10px;
+  font-weight: bold;
+  border: none;
+  background-color: #0051ff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.left-header{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+body.arabic .social-icons a{
+    display: inline-block;
+    gap: 7.5px;
+    margin-left: 40px;
+    padding-right: 0px;
 }

@@ -10,19 +10,22 @@
 <body>
 
     <header>
-        <a href="#" class="logo"> Youssef </a>
+        <div class="left-header">
+            <a data-lang="logo" href="#" class="logo"> Youssef </a>
+            <button id="lang-toggle">AR</button>
+        </div>
         <nav class="navigation">
-            <a href="#about_me">About Me</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <a data-lang="about_me" href="#about_me">About Me</a>
+            <a data-lang="projects" href="#projects">Projects</a>
+            <a data-lang="contact" href="#contact">Contact</a>
         </nav>
     </header>
 
     <section class="home">
         <div>
-            <h2>Hello, I'm Youssef<br><span>Web Developper</span></h2>
-            <h3>And I am A New Content Creator</h3>
-            <a href="#projects" class="home-btn">My Works</a>
+            <h2> <span class="spangreeting" data-lang="spangreeting">Hello, I'm Youssef</span><br><span class="spanwork" data-lang="spanwork" >Web Developper</span></h2>
+            <h3 data-lang="contentcreator">And I am A New Content Creator</h3>
+            <a data-lang="home_btn" href="#projects" class="home-btn">My Works</a>
             <div class="social-icons">
                 <a href="https://www.instagram.com/yozixofficial/"><i class="fa-brands fa-instagram"></i></a>  
                 <a href="https://www.youtube.com/@yozixofficial/"><i class="fa-brands fa-youtube"></i></a>
@@ -31,15 +34,15 @@
     </section>
 
 <section class="cards" id="about_me">
-    <h2 class="title">About Me</h2>
+    <h2 data-lang="about_me" class="title">About Me</h2>
     <div class="content">
         <div class="card">
             <div class="icon">
                 <i class="fa-solid fa-address-card"></i>
             </div>
             <div class="info">
-                <h3>Basic Info</h3>
-                <p>Hello , My name is Youssef , I'm 14 years old and I'm from Tunisia . My passions include programming and gaming - I love exploring new ideas and building creative projects .</p>
+                <h3 data-lang="basicinfo">Basic Info</h3>
+                <p data-lang="basicinfocontent">Hello , My name is Youssef , I'm 14 years old and I'm from Tunisia . My passions include programming and gaming - I love exploring new ideas and building creative projects .</p>
             </div>
         </div>
         <div class="card">
@@ -47,8 +50,8 @@
                 <i class="fa-solid fa-code"></i>
             </div>
             <div class="info">
-                <h3>Skills</h3>
-                <p class="p-skills">Html <i class="fa-solid fa-check"></i></p> <br> <p class="p-skills">Css <i class="fa-solid fa-check"></i> </p> <br> <p class="p-skills">Js <i class="fa-solid fa-spinner"></i> </p>
+                <h3 data-lang="skills">Skills</h3>
+                <p data-lang="html" class="p-skills">Html <i class="fa-solid fa-check"></i></p> <br> <p data-lang="css" class="p-skills">Css <i class="fa-solid fa-check"></i> </p> <br> <p data-lang="js" class="p-skills">Js <i class="fa-solid fa-spinner"></i> </p>
             </div>
         </div>
         <div class="card">
@@ -56,27 +59,27 @@
                 <i class="fa-solid fa-trophy"></i>
             </div>
             <div class="info">
-                <h3>Achievements</h3>
-                <p>This Website <i class="fa-solid fa-sitemap"></i><br> Youtube Channel <i class="fa-brands fa-youtube"></i></p>
+                <h3 data-lang="achievements">Achievements</h3>
+                <p data-lang="achievementscontent1">This Website <i class="fa-solid fa-sitemap"></i></p><p data-lang="achievementscontent2">Youtube Channel <i class="fa-brands fa-youtube"></i></p>
             </div>
         </div>
     </div>
 </section>
 
 <section class="projects" id="projects">
-<h1 class="projects-title">Projects</h1>
-<h2 class="projects-soon">Soon ...</h2>
+<h1 data-lang="projects" class="projects-title">Projects</h1>
+<h2 data-lang="soon" class="projects-soon">Soon ...</h2>
 </section>    
 
 <section class="cards-contact" id="contact">
-<h2 class="title">Contact Me</h2>
+<h2 data-lang="contact" class="title">Contact Me</h2>
 <div class="content">
         <div class="card">
             <div class="icon">
                 <i class="fa-solid fa-envelope"></i>
             </div>
             <div class="info">
-                <h3>Email</h3>
+                <h3 data-lang="email">Email</h3>
                 <p>youssefmojang9@gmail.com</p>
             </div>
         </div>
@@ -85,9 +88,9 @@
                 <i class="fa-solid fa-circle-user"></i>
             </div>
             <div class="info">
-                <h3>Social Media</h3>
-                <p><a class="youtube-btn" href="https://www.youtube.com/@yozixofficial/">Youtube <i class="fa-brands fa-youtube"></i></a></p>
-                <p><a class="instagram-btn" href="https://www.instagram.com/yozixofficial/">Instagram <i class="fa-brands fa-instagram"></i></a></p>
+                <h3 data-lang="socialmedia">Social Media</h3>
+                <p data-lang="youtube"><a class="youtube-btn" href="https://www.youtube.com/@yozixofficial/">Youtube <i class="fa-brands fa-youtube"></i></a></p>
+                <p data-lang="instagram"><a class="instagram-btn" href="https://www.instagram.com/yozixofficial/">Instagram <i class="fa-brands fa-instagram"></i></a></p>
             </div>
         </div>
 </div>
@@ -101,5 +104,7 @@
             </div>
 </footer>
 
+
+    <script src="script.js"></script>
 </body>
 </html>
